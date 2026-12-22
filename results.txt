@@ -1,0 +1,15 @@
+Python
+port=8311 input=27 cached=0 output=320 first=0.288s effective_prefill=93.8 decode=68.3
+Prose
+port=8311 input=26 cached=0 output=320 first=0.237s effective_prefill=109.8 decode=61.9
+JSON
+port=8311 input=37 cached=0 output=320 first=0.275s effective_prefill=134.8 decode=69.3
+Rust
+port=8311 input=21 cached=0 output=320 first=0.198s effective_prefill=106.0 decode=71.5
+port=8311 input=27 cached=0 output=256 first=0.559s effective_prefill=48.3 decode=59.6
+port=8312 input=27 cached=0 output=256 first=0.684s effective_prefill=39.5 decode=61.1
+port=8314 input=27 cached=0 output=256 first=0.695s effective_prefill=38.9 decode=59.8
+port=8313 input=27 cached=0 output=256 first=0.695s effective_prefill=38.8 decode=58.9
+aggregate including prompt=203.7 tok/s
+port=8311 input=15858 cached=0 output=2 first=13.863s effective_prefill=1143.9 decode=18.2
+port=8312 input=15858 cached=0 output=2 first=15.669s effective_prefill=1012.0 decode=25.0

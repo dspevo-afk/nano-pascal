@@ -1,0 +1,7 @@
+/build/
+/models/
+*.gguf
+*.eprof
+*.log
+__pycache__/
+.env
